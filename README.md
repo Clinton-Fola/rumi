@@ -8,20 +8,18 @@ A Mac app for managing disk space, searching for files, and giving you better co
 
 ## What you can do with it
 
-- See what's taking up space. Bigger cartridge, more space. Each colour is a kind of file.
-- See the space macOS uses for itself, which most apps leave out.
+- See what's taking up space. Bigger cartridge = more space. File types are colour coded.
 - See what grew or shrank since you last looked.
-- Clear caches, old downloads and duplicates. Everything goes to the Trash, so you can undo it.
+- Clear caches, old downloads and duplicates.
 - Search for any file from the menu bar, or press ⌃⌥Space in any app.
 - Open photos, videos and code without leaving the app.
-- Show only what you haven't touched in months.
 - Use the whole map from the keyboard, or with VoiceOver.
 - It keeps itself up to date. Opening it doesn't start a scan.
-- Plug in a drive and map that too.
-- It can warn you when space runs low. Once, not every day.
-- Ask what a folder is, and whether it's safe to delete.
-- Find what apps you've deleted left behind.
-- If your disk is filling up steadily, it says roughly when it will be full.
+- Plug in an external storage device and map that too.
+- It can warn you when space runs low.
+- Ask what a folder or file is, and whether it's safe to delete.
+- Get an estimate of how when your storage will be full.
+- See the space macOS uses for itself.
 
 It runs entirely on your Mac. No account, and nothing is sent anywhere.
 
